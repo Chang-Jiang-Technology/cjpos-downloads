@@ -2,6 +2,10 @@
 
 What each CJ POS update brings, in plain words. Newest first. This lists production builds.
 
+## 1.0.7 (build 10) - 2 January 2027
+
+- A sale paid after 4 PM no longer prints the next day's date on the receipt
+
 ## 1.0.6 (build 9) - 31 December 2026
 
 - Long names on receipts, table QR slips and kitchen slips now wrap between words
